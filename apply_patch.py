@@ -50,6 +50,9 @@ CSS = r"""
       [data-testid="compact-section-toolbar"] [role="tab"]{min-height:20px!important;height:20px!important;padding:2px 8px!important;font-size:11px!important}
       [data-testid="compact-section-toolbar"] .size-8{width:22px!important;height:22px!important}
       [data-testid="bottom-tabs"] [value="sniffer"]{order:-1!important}
+      [data-testid="bottom-tabs"]{min-height:0!important;padding:2px!important;gap:2px!important}
+      [data-testid="bottom-tabs"] [role="tab"]{min-height:0!important;height:auto!important;padding:2px 8px!important;gap:2px!important;font-size:6px!important}
+      [data-testid="bottom-tabs"] [role="tab"] svg{width:7px!important;height:7px!important}
 """
 
 
